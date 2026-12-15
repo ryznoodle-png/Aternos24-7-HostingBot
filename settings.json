@@ -1,5 +1,5 @@
 {
-  "name": "AFK Bot",
+  "name": "24/7 Online Bot",
   "bot-account": {
     "username": "imgonnacream",
     "password": "",
@@ -31,8 +31,8 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Slobos!",
+        "I'm a AFK BOT",
+        "Subscribe to RYZNOODLE on yt!",
         "I like to play Minecraft!"
       ]
     },
